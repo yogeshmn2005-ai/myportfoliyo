@@ -606,7 +606,7 @@ export default function Home() {
                   icon={<MailOutlined />}
                   onClick={() => setModalOpen(true)}
                 >
-                  Let's Connect
+                  Let&apos;s Connect
                 </Button>
               </Space>
             </GlassCard>
@@ -804,7 +804,7 @@ export default function Home() {
                 Featured Projects
               </Title>
               <Paragraph style={{ color: THEME.subtleText, fontSize: "18px" }}>
-                Some of my recent work that I'm proud of
+                Some of my recent work that I&apos;m proud of
               </Paragraph>
             </div>
             <Row gutter={[28, 28]}>
@@ -960,10 +960,10 @@ export default function Home() {
           <div style={{ maxWidth: "880px", margin: "0 auto", width: "100%" }}>
             <div style={{ textAlign: "center", marginBottom: "48px" }}>
               <Title level={2} style={{ color: "white", marginBottom: "12px" }}>
-                Let's Create Something Amazing
+                Let&apos;s Create Something Amazing
               </Title>
               <Paragraph style={{ color: THEME.subtleText, fontSize: "18px" }}>
-                Ready to bring your ideas to life? Let's discuss your next
+                Ready to bring your ideas to life? Let&apos;s discuss your next
                 project.
               </Paragraph>
             </div>
@@ -1145,7 +1145,7 @@ export default function Home() {
               marginBottom: "24px",
             }}
           >
-            Let's Start a Conversation
+            Let&apos;s Start a Conversation
           </Title>
           <Form
             form={form}
